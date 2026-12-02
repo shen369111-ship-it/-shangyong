@@ -1,0 +1,2073 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>臻叙 ZHĒNXÙ — 独立思想、深度长文与影像沙龙</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: {
+              50: '#FDFCFA',
+              100: '#FAF7F2',
+              200: '#F3EEE4',
+              300: '#E7DFD0',
+            },
+            champagne: {
+              100: '#F7EFE0',
+              200: '#EAD8B7',
+              300: '#D8B97D',
+              400: '#C6A365',
+              500: '#B08C4E',
+              600: '#9E7C43',
+              700: '#7C5F30',
+            },
+            charcoal: {
+              900: '#231F1A',
+              800: '#352F28',
+              700: '#4E463C',
+              600: '#6E6458',
+              500: '#8E8273',
+            },
+          },
+          fontFamily: {
+            serifDisplay: ['"Cormorant Garamond"', '"Noto Serif SC"', 'Georgia', 'serif'],
+            serifBody: ['"Noto Serif SC"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            sansUI: ['"Plus Jakarta Sans"', '"Noto Sans SC"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          boxShadow: {
+            luxury: '0 20px 50px -15px rgba(35, 31, 26, 0.08), 0 4px 16px -4px rgba(158, 124, 67, 0.08)',
+            goldGlow: '0 10px 30px -6px rgba(198, 163, 101, 0.35)',
+            cardHover: '0 24px 55px -16px rgba(35, 31, 26, 0.12), 0 8px 22px -6px rgba(158, 124, 67, 0.14)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --bg-ivory: #FAF7F2;
+      --surface-white: #FFFFFF;
+      --gold-primary: #C6A365;
+      --gold-deep: #9E7C43;
+      --ink-primary: #231F1A;
+      --ink-secondary: #6E6458;
+      --border-hairline: rgba(158, 124, 67, 0.2);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: #FAF7F2;
+      color: #231F1A;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(216, 185, 125, 0.13) 0%, transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(198, 163, 101, 0.09) 0%, transparent 38%),
+        linear-gradient(180deg, #FDFCFA 0%, #FAF7F2 55%, #F5EFE4 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .glass-nav {
+      background: rgba(253, 252, 250, 0.84);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(158, 124, 67, 0.18);
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(125deg, #9E7C43 0%, #C6A365 45%, #E0C48D 75%, #9E7C43 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #C6A365 0%, #B38E4E 55%, #9E7C43 100%);
+      color: #FFFFFF;
+      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .gold-btn:hover {
+      background: linear-gradient(135deg, #D2B276 0%, #C09A58 55%, #A88447 100%);
+      box-shadow: 0 12px 28px -6px rgba(158, 124, 67, 0.42);
+      transform: translateY(-1px);
+    }
+
+    .gold-btn:active {
+      transform: translateY(0px);
+    }
+
+    .editorial-card {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(158, 124, 67, 0.18);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, border-color 0.32s ease;
+    }
+
+    .editorial-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 24px 55px -16px rgba(35, 31, 26, 0.11), 0 8px 22px -6px rgba(158, 124, 67, 0.13);
+      border-color: rgba(198, 163, 101, 0.42);
+    }
+
+    .paywall-fade {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(250, 247, 242, 0.88) 45%, #FAF7F2 100%);
+    }
+
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: rgba(231, 223, 208, 0.35);
+      border-radius: 9999px;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: rgba(158, 124, 67, 0.35);
+      border-radius: 9999px;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: rgba(158, 124, 67, 0.6);
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeUp 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+  </style>
+</head>
+<body class="text-charcoal-900 antialiased selection:bg-champagne-200 selection:text-charcoal-900">
+  <!-- 顶部固定毛玻璃导航栏 -->
+  <header class="glass-nav sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="h-16 sm:h-20 flex items-center justify-between gap-3">
+        <!-- 品牌徽标与名称 -->
+        <button
+          id="brandLogoBtn"
+          type="button"
+          class="flex items-center gap-3 text-left group focus:outline-none"
+          aria-label="回到臻叙首页"
+        >
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-champagne-200 via-ivory-50 to-champagne-300 border border-champagne-400/50 flex items-center justify-center shadow-sm group-hover:shadow-goldGlow transition-all duration-300">
+            <svg class="w-5 h-5 sm:w-6 sm:h-6 text-champagne-600" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="6" width="20" height="20" rx="5" transform="rotate(45 16 16)" stroke="currentColor" stroke-width="1.5" />
+              <path d="M11.5 12H20.5L11.5 20H20.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="16" cy="7.5" r="1.2" fill="currentColor" />
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-baseline gap-2">
+              <span class="font-serifDisplay text-xl sm:text-2xl font-semibold tracking-wider text-charcoal-900">臻叙</span>
+              <span class="hidden sm:inline-block font-serifDisplay text-xs tracking-[0.26em] text-champagne-600 uppercase">ZHĒNXÙ</span>
+            </div>
+            <p class="hidden md:block text-[11px] tracking-widest text-charcoal-500">独立思想 · 深度长文 · 影像沙龙</p>
+          </div>
+        </button>
+
+        <!-- 核心导航视图切换（桌面端） -->
+        <nav class="hidden lg:flex items-center gap-1.5 bg-ivory-200/75 p-1.5 rounded-full border border-champagne-400/20" aria-label="主导航">
+          <button
+            type="button"
+            data-nav="feed"
+            class="nav-pill px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 flex items-center gap-1.5"
+          >
+            <span>精选动态</span>
+          </button>
+          <button
+            type="button"
+            data-nav="essays"
+            class="nav-pill px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 flex items-center gap-1.5"
+          >
+            <span>深度长文</span>
+          </button>
+          <button
+            type="button"
+            data-nav="salon"
+            class="nav-pill px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 flex items-center gap-1.5"
+          >
+            <span>视频沙龙</span>
+          </button>
+          <button
+            type="button"
+            data-nav="studio"
+            class="nav-pill px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 flex items-center gap-1.5"
+          >
+            <span>创作与收益</span>
+          </button>
+        </nav>
+
+        <!-- 右侧用户信息与快捷操作 -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button
+            id="quickPublishBtn"
+            type="button"
+            class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium border border-champagne-400/45 bg-white/80 text-charcoal-800 hover:bg-champagne-100/70 transition-colors"
+          >
+            <svg class="w-4 h-4 text-champagne-600" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+            </svg>
+            <span>发布作品</span>
+          </button>
+
+          <div id="userAccountWidget" class="flex items-center gap-2">
+            <!-- 由 JS 动态渲染：游客登录/注册按钮 或 已记忆用户头像卡片 -->
+          </div>
+        </div>
+      </div>
+
+      <!-- 移动端/平板横向滚动导航 -->
+      <div class="flex lg:hidden items-center gap-1.5 pb-2.5 overflow-x-auto no-scrollbar">
+        <button type="button" data-nav="feed" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-medium transition-all">精选动态</button>
+        <button type="button" data-nav="essays" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-medium transition-all">深度长文</button>
+        <button type="button" data-nav="salon" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-medium transition-all">视频沙龙</button>
+        <button type="button" data-nav="studio" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-medium transition-all">创作与收益</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 顶部优雅消息通知条（替代 alert） -->
+  <div id="toastBanner" class="fixed top-24 right-4 sm:right-8 z-50 max-w-sm pointer-events-none transition-all duration-300 opacity-0 translate-y-2">
+    <div id="toastInner" class="pointer-events-auto rounded-2xl bg-charcoal-900/95 text-ivory-50 px-4 py-3.5 shadow-luxury border border-champagne-400/35 flex items-start gap-3">
+      <span class="mt-0.5 w-2 h-2 rounded-full bg-champagne-300 shrink-0"></span>
+      <p id="toastMessage" class="text-xs sm:text-sm leading-relaxed"></p>
+    </div>
+  </div>
+
+  <!-- 主内容容器 -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-10 pb-20">
+    <!-- 臻叙品牌题头与筛选栏（在动态流/长文/视频沙龙显示） -->
+    <section id="editorialHeader" class="mb-8 sm:mb-10">
+      <div class="rounded-3xl bg-white/80 border border-champagne-400/20 p-6 sm:p-9 shadow-luxury relative overflow-hidden">
+        <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-champagne-200/35 blur-3xl pointer-events-none"></div>
+        <div class="absolute -left-10 -bottom-20 w-56 h-56 rounded-full bg-champagne-300/20 blur-3xl pointer-events-none"></div>
+
+        <div class="relative flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-champagne-100 border border-champagne-300/50 text-champagne-700 text-xs tracking-wider mb-3">
+              <span class="w-1.5 h-1.5 rounded-full bg-champagne-500"></span>
+              <span>COMMERCIAL EDITORIAL &amp; VIDEO SALON</span>
+            </div>
+            <h1 id="heroTitle" class="font-serifDisplay text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-charcoal-900 leading-tight">
+              以从容文字与影像，<span class="gold-gradient-text">叙写值得珍藏的时代</span>
+            </h1>
+            <p id="heroSubtitle" class="mt-2.5 text-sm sm:text-base text-charcoal-600 leading-relaxed">
+              汇聚短文札记、付费深度长文与高清影像沙龙。支持本地视频直传、多渠道收银台结算与透明的创作者分成体系。
+            </p>
+          </div>
+
+          <!-- 搜索与体裁筛选 -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 shrink-0">
+            <div class="relative">
+              <input
+                id="searchInput"
+                type="text"
+                placeholder="搜索作者、标题或主题..."
+                class="w-full sm:w-56 pl-9 pr-4 py-2.5 rounded-2xl bg-ivory-50 border border-champagne-400/25 text-sm text-charcoal-900 placeholder:text-charcoal-500 focus:outline-none focus:border-champagne-500 focus:bg-white transition-all"
+              />
+              <svg class="w-4 h-4 text-charcoal-500 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.4a7.25 7.25 0 11-14.5 0 7.25 7.25 0 0114.5 0z" />
+              </svg>
+            </div>
+            <button
+              id="openStudioFromHeroBtn"
+              type="button"
+              class="gold-btn px-5 py-2.5 rounded-2xl text-sm font-medium shadow-goldGlow flex items-center justify-center gap-2"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+              </svg>
+              <span>创作 / 上传视频</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 分类筛选标签 -->
+        <div id="categoryFilterBar" class="relative mt-6 pt-5 border-t border-champagne-400/15 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" data-filter="all" class="filter-chip px-3.5 py-1.5 rounded-full text-xs font-medium transition-all">全部精选</button>
+            <button type="button" data-filter="short" class="filter-chip px-3.5 py-1.5 rounded-full text-xs font-medium transition-all">短文札记</button>
+            <button type="button" data-filter="essay" class="filter-chip px-3.5 py-1.5 rounded-full text-xs font-medium transition-all">深度长文</button>
+            <button type="button" data-filter="video" class="filter-chip px-3.5 py-1.5 rounded-full text-xs font-medium transition-all">影像沙龙</button>
+            <button type="button" data-filter="paid" class="filter-chip px-3.5 py-1.5 rounded-full text-xs font-medium transition-all">付费阅览</button>
+          </div>
+          <div class="text-xs text-charcoal-500 flex items-center gap-3">
+            <span id="contentCountLabel">共 6 篇精选内容</span>
+            <span class="hidden sm:inline text-champagne-500">•</span>
+            <span class="hidden sm:inline">创作者分成结算机制已启用</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 视图 1/2/3：内容流区域（动态流 / 深度长文 / 视频沙龙） -->
+    <section id="streamView" class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
+      <!-- 左侧主内容列 -->
+      <div class="lg:col-span-8 space-y-6" id="postsContainer">
+        <!-- 由 JS 动态渲染内容卡片 -->
+      </div>
+
+      <!-- 右侧策展侧边栏 -->
+      <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-28">
+        <!-- 当前身份与记忆状态卡 -->
+        <div id="sidebarIdentityCard" class="editorial-card rounded-3xl p-6">
+          <!-- 由 JS 动态渲染 -->
+        </div>
+
+        <!-- 臻叙驻场创作者榜单 -->
+        <div class="editorial-card rounded-3xl p-6">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="font-serifDisplay text-xl font-semibold text-charcoal-900">驻场名家</h2>
+            <span class="text-[11px] tracking-widest uppercase text-champagne-600">CURATED</span>
+          </div>
+          <div id="featuredCreatorsList" class="space-y-4">
+            <!-- 由 JS 动态渲染 -->
+          </div>
+        </div>
+
+        <!-- 商业结算与服务说明（克制体现平台运营与结算费，不喧宾夺主） -->
+        <div class="rounded-3xl bg-ivory-200/75 border border-champagne-400/20 p-5 text-xs text-charcoal-600 leading-relaxed">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-semibold text-charcoal-800">臻叙 · 创作分成与结算规则</span>
+            <span class="text-champagne-700 font-medium">商用结算</span>
+          </div>
+          <p>
+            读者打赏与长文解锁款项将按订单自动核算创作者分成；平台仅收取少量技术维护与通道结算服务费，用于保障高清音视频分发与安全收银。
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- 视图 4：创作者发布与收益中心（Studio） -->
+    <section id="studioView" class="hidden space-y-8 animate-fade-up">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-champagne-400/20 pb-6">
+        <div>
+          <span class="text-xs tracking-[0.22em] uppercase text-champagne-600 font-medium">CREATOR STUDIO &amp; SETTLEMENT</span>
+          <h2 class="font-serifDisplay text-3xl sm:text-4xl font-semibold text-charcoal-900 mt-1">创作者发布与收益中心</h2>
+          <p class="text-sm text-charcoal-600 mt-1.5">发布短文、付费深度长文或上传本地视频，实时查看打赏与解锁分成结算明细。</p>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <button
+            type="button"
+            onclick="switchView('feed')"
+            class="px-4 py-2 rounded-2xl text-xs sm:text-sm font-medium bg-white border border-champagne-400/30 text-charcoal-800 hover:bg-champagne-100/60 transition-colors"
+          >
+            返回内容流
+          </button>
+        </div>
+      </div>
+
+      <!-- 收益概览指标卡 -->
+      <div id="studioMetricsGrid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-5">
+        <!-- 由 JS 动态渲染 -->
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
+        <!-- 左侧：作品发布器（含本地视频上传） -->
+        <div class="lg:col-span-7 editorial-card rounded-3xl p-6 sm:p-8">
+          <div class="flex items-center justify-between mb-6">
+            <div>
+              <h3 class="font-serifDisplay text-2xl font-semibold text-charcoal-900">撰写或上传新作品</h3>
+              <p class="text-xs text-charcoal-500 mt-0.5">支持短文、付费长文与本地视频文件实时预览发布</p>
+            </div>
+            <span id="studioAuthorBadge" class="px-3 py-1 rounded-full bg-champagne-100 text-champagne-700 text-xs font-medium"></span>
+          </div>
+
+          <form id="publishForm" class="space-y-5">
+            <!-- 体裁选择 -->
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-charcoal-600 mb-2">选择内容形态</label>
+              <div class="grid grid-cols-3 gap-2.5">
+                <button type="button" data-pub-type="short" class="pub-type-btn py-2.5 px-3 rounded-2xl border text-xs sm:text-sm font-medium transition-all">短文札记</button>
+                <button type="button" data-pub-type="essay" class="pub-type-btn py-2.5 px-3 rounded-2xl border text-xs sm:text-sm font-medium transition-all">深度长文</button>
+                <button type="button" data-pub-type="video" class="pub-type-btn py-2.5 px-3 rounded-2xl border text-xs sm:text-sm font-medium transition-all">视频沙龙</button>
+              </div>
+            </div>
+
+            <!-- 标题与主题标签 -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="sm:col-span-2">
+                <label for="pubTitle" class="block text-xs font-medium text-charcoal-700 mb-1.5">作品标题</label>
+                <input
+                  id="pubTitle"
+                  type="text"
+                  required
+                  placeholder="例如：暮色中的极简书房与慢思考"
+                  class="w-full px-4 py-2.5 rounded-2xl bg-ivory-50 border border-champagne-400/25 text-sm text-charcoal-900 focus:outline-none focus:border-champagne-500 focus:bg-white"
+                />
+              </div>
+              <div>
+                <label for="pubTag" class="block text-xs font-medium text-charcoal-700 mb-1.5">主题标签</label>
+                <input
+                  id="pubTag"
+                  type="text"
+                  placeholder="美学 / 商业 / 影像"
+                  class="w-full px-4 py-2.5 rounded-2xl bg-ivory-50 border border-champagne-400/25 text-sm text-charcoal-900 focus:outline-none focus:border-champagne-500 focus:bg-white"
+                />
+              </div>
+            </div>
+
+            <!-- 长文专属：付费解锁设置 -->
+            <div id="essayPricingBox" class="hidden rounded-2xl bg-champagne-100/55 border border-champagne-300/50 p-4 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold text-charcoal-800">深度长文阅览模式</span>
+                <label class="inline-flex items-center gap-2 text-xs text-charcoal-700 cursor-pointer">
+                  <input id="pubIsPaid" type="checkbox" class="rounded border-champagne-400 text-champagne-600 focus:ring-champagne-500" />
+                  <span>开启全文付费解锁</span>
+                </label>
+              </div>
+              <div id="pubPriceRow" class="hidden pt-1">
+                <label for="pubPrice" class="block text-xs text-charcoal-600 mb-1">解锁单价（元 CNY）</label>
+                <input
+                  id="pubPrice"
+                  type="number"
+                  min="1"
+                  max="999"
+                  step="1"
+                  value="18"
+                  class="w-36 px-3.5 py-2 rounded-xl bg-white border border-champagne-400/35 text-sm font-medium text-charcoal-900 focus:outline-none focus:border-champagne-500"
+                />
+              </div>
+            </div>
+
+            <!-- 视频专属：上传本地视频文件 或 视频链接 -->
+            <div id="videoUploadBox" class="hidden rounded-2xl bg-ivory-200/70 border border-champagne-400/25 p-4 sm:p-5 space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h4 class="text-sm font-semibold text-charcoal-900">上传本地视频文件</h4>
+                  <p class="text-xs text-charcoal-500">支持 MP4 / WebM / MOV 等常见格式，上传后即时生成本地播放流</p>
+                </div>
+                <label class="gold-btn cursor-pointer px-4 py-2 rounded-xl text-xs font-medium inline-flex items-center gap-1.5 self-start sm:self-auto">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5" />
+                  </svg>
+                  <span>选择视频文件</span>
+                  <input id="localVideoInput" type="file" accept="video/*" class="hidden" />
+                </label>
+              </div>
+
+              <div id="uploadedVideoPreviewWrap" class="hidden space-y-2">
+                <div class="flex items-center justify-between text-xs text-charcoal-700 bg-white/80 px-3 py-2 rounded-xl border border-champagne-400/20">
+                  <span id="uploadedVideoFileName" class="truncate font-medium"></span>
+                  <button type="button" id="clearUploadedVideoBtn" class="text-champagne-700 hover:underline shrink-0 ml-2">移除</button>
+                </div>
+                <video id="studioVideoPreview" controls class="w-full max-h-64 rounded-2xl bg-charcoal-900 object-cover"></video>
+              </div>
+
+              <div>
+                <label for="pubVideoUrl" class="block text-xs text-charcoal-600 mb-1">或填写备用视频链接（可选，未上传本地文件时使用示例影片）</label>
+                <input
+                  id="pubVideoUrl"
+                  type="url"
+                  placeholder="https://example.com/film.mp4"
+                  class="w-full px-3.5 py-2 rounded-xl bg-white border border-champagne-400/25 text-xs sm:text-sm text-charcoal-900 focus:outline-none focus:border-champagne-500"
+                />
+              </div>
+            </div>
+
+            <!-- 正文 / 导语 / 影片说明 -->
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="pubContent" class="text-xs font-medium text-charcoal-700">正文内容 / 导语摘要</label>
+                <span id="pubCharCount" class="text-[11px] text-charcoal-500">0 字</span>
+              </div>
+              <textarea
+                id="pubContent"
+                rows="6"
+                required
+                placeholder="写下你的洞见、长文段落或影像创作手记..."
+                class="w-full px-4 py-3 rounded-2xl bg-ivory-50 border border-champagne-400/25 text-sm leading-relaxed text-charcoal-900 focus:outline-none focus:border-champagne-500 focus:bg-white font-serifBody"
+              ></textarea>
+            </div>
+
+            <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <p class="text-xs text-charcoal-500">发布后将立即同步至内容流与本地档案。</p>
+              <button type="submit" class="gold-btn px-6 py-3 rounded-2xl text-sm font-medium shadow-goldGlow">
+                立即发布到臻叙
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- 右侧：分账明细与克制的服务费率调节 -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="editorial-card rounded-3xl p-6">
+            <div class="flex items-center justify-between mb-4">
+              <div>
+                <h3 class="font-serifDisplay text-xl font-semibold text-charcoal-900">分成与结算账单</h3>
+                <p class="text-xs text-charcoal-500">每笔打赏与解锁均实时核算创作者净收益</p>
+              </div>
+              <button
+                type="button"
+                id="toggleFeeConfigBtn"
+                class="text-xs text-champagne-700 hover:text-charcoal-900 underline underline-offset-4"
+              >
+                结算费率设置
+              </button>
+            </div>
+
+            <!-- 隐晦低调的平台技术与结算服务费率微调面板（默认折叠） -->
+            <div id="feeConfigPanel" class="hidden mb-5 rounded-2xl bg-ivory-200/80 border border-champagne-400/25 p-4 space-y-2.5">
+              <div class="flex items-center justify-between text-xs">
+                <span class="font-medium text-charcoal-800">平台技术与通道结算服务费</span>
+                <span id="feeRateDisplay" class="font-semibold text-champagne-700">12%</span>
+              </div>
+              <input
+                id="feeRateSlider"
+                type="range"
+                min="0"
+                max="25"
+                step="1"
+                value="12"
+                class="w-full accent-champagne-600 cursor-pointer"
+              />
+              <div class="flex items-center justify-between text-[11px] text-charcoal-600">
+                <span>创作者实际分成比例：<strong id="creatorShareDisplay" class="text-charcoal-900">88%</strong></span>
+                <span>自动入账结算</span>
+              </div>
+            </div>
+
+            <div id="ledgerList" class="space-y-3 max-h-96 overflow-y-auto custom-scrollbar pr-1">
+              <!-- 由 JS 动态渲染结算账单 -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="border-t border-champagne-400/20 bg-ivory-100/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-charcoal-600">
+      <div class="flex items-center gap-2.5">
+        <span class="font-serifDisplay text-base font-semibold text-charcoal-900">臻叙 ZHĒNXÙ</span>
+        <span class="text-champagne-500">|</span>
+        <span>象牙白与香槟金美学下的商业内容与影像社区</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span>支持多渠道支付与创作者分成</span>
+        <span class="text-champagne-500">•</span>
+        <span>© <span id="footerYear">2026</span> ZHĒNXÙ EDITORIAL</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 模态框 1：用户注册 / 登录 / 资料记忆弹窗 -->
+  <div id="authModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal-900/55 backdrop-blur-sm">
+    <div class="bg-ivory-50 border border-champagne-400/30 rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-luxury relative animate-fade-up">
+      <button type="button" data-close-modal="authModal" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-ivory-200 hover:bg-champagne-200/70 flex items-center justify-center text-charcoal-700" aria-label="关闭弹窗">
+        ✕
+      </button>
+
+      <div id="authModalContent">
+        <!-- 由 JS 动态渲染：未登录时显示注册/登录表单，已登录时显示档案管理与切换 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 模态框 2：优雅收银台（打赏创作者 / 解锁付费长文，支持多种付款方式） -->
+  <div id="checkoutModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal-900/60 backdrop-blur-sm">
+    <div class="bg-ivory-50 border border-champagne-400/35 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-luxury relative animate-fade-up max-h-[92vh] overflow-y-auto custom-scrollbar">
+      <button type="button" data-close-modal="checkoutModal" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-ivory-200 hover:bg-champagne-200/70 flex items-center justify-center text-charcoal-700" aria-label="关闭收银台">
+        ✕
+      </button>
+
+      <div id="checkoutModalContent">
+        <!-- 由 JS 动态渲染收银台 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 模态框 3：长文沉浸阅读 / 评论详情弹窗 -->
+  <div id="readerModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal-900/60 backdrop-blur-sm">
+    <div class="bg-ivory-50 border border-champagne-400/35 rounded-3xl max-w-3xl w-full p-6 sm:p-10 shadow-luxury relative animate-fade-up max-h-[90vh] overflow-y-auto custom-scrollbar">
+      <button type="button" data-close-modal="readerModal" class="sticky float-right top-0 z-10 w-9 h-9 rounded-full bg-ivory-200/95 hover:bg-champagne-200 flex items-center justify-center text-charcoal-800 shadow-sm" aria-label="关闭阅读器">
+        ✕
+      </button>
+      <div id="readerModalContent">
+        <!-- 由 JS 动态渲染 -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * 臻叙 ZHĒNXÙ 核心状态与本地持久化引擎
+     * 所有用户记忆、已解锁长文、打赏与分成账单、发布作品均持久化存储于 localStorage。
+     */
+    const STORAGE_KEY = 'ZHENXU_COMMERCIAL_PLATFORM_V1';
+
+    const DEFAULT_CREATORS = {
+      linwan: {
+        id: 'linwan',
+        name: '林晚照',
+        title: '商业美学观察者 · 《器物与秩序》主笔',
+        avatarBg: 'from-champagne-300 to-champagne-500',
+        initials: '林',
+        bio: '长期关注消费品牌叙事、空间光影与慢节奏生活商业模式。',
+      },
+      shenyu: {
+        id: 'shenyu',
+        name: '沈屿川',
+        title: '独立纪录片导演 · 影像沙龙策展人',
+        avatarBg: 'from-charcoal-700 to-charcoal-900',
+        initials: '沈',
+        bio: '以建筑、海风与手工艺为线索，记录具时间感的视觉短片。',
+      },
+      songqing: {
+        id: 'songqing',
+        name: '宋清音',
+        title: '出版人与文化评论作者',
+        avatarBg: 'from-champagne-400 to-champagne-700',
+        initials: '宋',
+        bio: '探讨数字时代的长文阅读、个人品牌资产与独立创作者经济。',
+      },
+    };
+
+    const DEFAULT_POSTS = [
+      {
+        id: 'post-101',
+        type: 'short',
+        authorId: 'linwan',
+        authorName: '林晚照',
+        authorTitle: '商业美学观察者',
+        authorInitials: '林',
+        createdAt: '2 小时前',
+        tag: '克制美学',
+        title: '真正高级的商业空间，从不急于填满每一寸留白',
+        excerpt: '清晨的象牙白墙面承接第一缕香槟色日光时，情绪不需要喧哗。品牌与人之间的信任，往往始于恰到好处的呼吸感与材质诚实。',
+        body: '清晨的象牙白墙面承接第一缕香槟色日光时，情绪不需要喧哗。品牌与人之间的信任，往往始于恰到好处的呼吸感与材质诚实。\n\n我们见过太多堆砌符号的表达，却很少看到愿意把时间、光线与静默留给观者的作品。当内容回归质感本身，价值便自然沉淀。',
+        isPaid: false,
+        price: 0,
+        likes: 148,
+        bookmarks: 62,
+        tipsTotal: 320,
+        comments: [
+          { id: 'c1', author: '苏棠', text: '“呼吸感与材质诚实”太准了，阅读体验也很安静。', time: '1 小时前' },
+        ],
+      },
+      {
+        id: 'post-102',
+        type: 'essay',
+        authorId: 'songqing',
+        authorName: '宋清音',
+        authorTitle: '出版人与文化评论作者',
+        authorInitials: '宋',
+        createdAt: '5 小时前',
+        tag: '深度长文 · 商业洞察',
+        title: '从流量喧嚣到深渊共鸣：为什么深度长文正在重建高价值连接',
+        excerpt: '当算法把注意力切碎成几秒钟的刺激，愿意为完整逻辑、扎实田野与独立视角付费的读者，正在形成更具黏性的高端文化圈层。',
+        body: '当算法把注意力切碎成几秒钟的刺激，愿意为完整逻辑、扎实田野与独立视角付费的读者，正在形成更具黏性的高端文化圈层。\n\n过去十年，内容行业习惯用“规模”衡量一切；而在新的商业周期里，“信任密度”与“复读率”开始变得更为关键。一篇经过数周打磨的长文，不仅传递信息，更建立一种审美的契约。\n\n对于创作者而言，拥有直接的付费解锁与打赏机制，意味着创作不再完全受制于单一广告周期；对于平台而言，健康的分成与结算体系，才是长期商业生命的底座。真正的精品社区，应当让写作者体面地生活，也让读者在每一次打开页面时感到被尊重。',
+        isPaid: true,
+        price: 18,
+        likes: 236,
+        bookmarks: 119,
+        tipsTotal: 680,
+        comments: [
+          { id: 'c2', author: '顾言', text: '第三段关于“信任密度”的拆解非常透彻，值得反复读。', time: '3 小时前' },
+        ],
+      },
+      {
+        id: 'post-103',
+        type: 'video',
+        authorId: 'shenyu',
+        authorName: '沈屿川',
+        authorTitle: '独立纪录片导演',
+        authorInitials: '沈',
+        createdAt: '昨天',
+        tag: '影像沙龙 · 4K 质感',
+        title: '《海雾与铜器》先导影像：在慢镜头里听见时间流淌',
+        excerpt: '这是一段关于海岸清晨、黄铜器皿与手作工坊的视觉片段。你也可以在右侧“创作与收益”中心上传自己的本地视频文件进行实时播放。',
+        body: '拍摄于深秋海边的清晨六点。海雾尚未散尽，工坊里的暖灯亮起，黄铜在打磨盘上折射出温润的香槟光泽。\n\n影像不需要繁复剪辑，一帧稳定的构图与真实的环境音，就能把观众带入另一个时间维度。',
+        videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
+        isLocalVideo: false,
+        videoFileName: '海雾与铜器_影像样片.mp4',
+        isPaid: false,
+        price: 0,
+        likes: 312,
+        bookmarks: 154,
+        tipsTotal: 940,
+        comments: [
+          { id: 'c3', author: '周嘉禾', text: '色彩调性很克制，配合臻叙的象牙白界面特别舒服。', time: '18 小时前' },
+        ],
+      },
+      {
+        id: 'post-104',
+        type: 'essay',
+        authorId: 'linwan',
+        authorName: '林晚照',
+        authorTitle: '商业美学观察者',
+        authorInitials: '林',
+        createdAt: '2 天前',
+        tag: '品牌与器物',
+        title: '高端品牌的定价权，究竟来自工艺、稀缺还是精神主权？',
+        excerpt: '拆解十二个跨越周期的独立品牌案例，探讨在信息高度透明的时代，消费者究竟愿意为怎样的“叙事确定性”买单。',
+        body: '拆解十二个跨越周期的独立品牌案例，探讨在信息高度透明的时代，消费者究竟愿意为怎样的“叙事确定性”买单。\n\n溢价从来不是靠昂贵材料单方面撑起的，而是来自长期主义的兑现。当一家机构连续五年保持一致的审美水准、服务标准与作品厚度，价格便成了价值的自然映照。',
+        isPaid: true,
+        price: 28,
+        likes: 189,
+        bookmarks: 95,
+        tipsTotal: 520,
+        comments: [],
+      },
+    ];
+
+    const DEFAULT_LEDGER = [
+      {
+        id: 'tx-9001',
+        type: '打赏分成',
+        postTitle: '《海雾与铜器》先导影像',
+        creatorName: '沈屿川',
+        grossAmount: 100,
+        feeRate: 12,
+        feeAmount: 12,
+        creatorNet: 88,
+        method: '微信支付',
+        payer: '苏棠',
+        time: '今天 14:20',
+      },
+      {
+        id: 'tx-9002',
+        type: '长文解锁',
+        postTitle: '从流量喧嚣到深渊共鸣：为什么深度长文正在重建高价值连接',
+        creatorName: '宋清音',
+        grossAmount: 18,
+        feeRate: 12,
+        feeAmount: 2.16,
+        creatorNet: 15.84,
+        method: '支付宝',
+        payer: '顾言',
+        time: '今天 10:05',
+      },
+    ];
+
+    function createInitialState() {
+      return {
+        currentView: 'feed', // 'feed' | 'essays' | 'salon' | 'studio'
+        activeFilter: 'all', // 'all' | 'short' | 'essay' | 'video' | 'paid'
+        searchQuery: '',
+        platformFeeRate: 12, // 默认 12% 平台运营与结算服务费，创作者占 88%
+        currentUser: null, // 未登录时为 null（游客），注册/登录后持久化保存
+        savedProfiles: [], // 记忆曾登录/注册过的用户档案列表
+        likedPostIds: [],
+        bookmarkedPostIds: [],
+        unlockedEssayIds: [],
+        posts: DEFAULT_POSTS,
+        ledger: DEFAULT_LEDGER,
+      };
+    }
+
+    let appState = loadState();
+    let studioPubType = 'short';
+    let uploadedVideoObjectUrl = '';
+    let uploadedVideoFileName = '';
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return createInitialState();
+        const parsed = JSON.parse(raw);
+        return {
+          ...createInitialState(),
+          ...parsed,
+          posts: Array.isArray(parsed.posts) && parsed.posts.length ? parsed.posts : DEFAULT_POSTS,
+          ledger: Array.isArray(parsed.ledger) ? parsed.ledger : DEFAULT_LEDGER,
+        };
+      } catch (err) {
+        console.error('读取本地状态失败:', err);
+        return createInitialState();
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (err) {
+        console.warn('持久化存储提示:', err);
+      }
+    }
+
+    // 优雅消息提示框（绝不使用 alert）
+    let toastTimer = null;
+    function showToast(message) {
+      const banner = document.getElementById('toastBanner');
+      const textEl = document.getElementById('toastMessage');
+      if (!banner || !textEl) return;
+      textEl.textContent = message;
+      banner.classList.remove('opacity-0', 'translate-y-2');
+      banner.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        banner.classList.remove('opacity-100', 'translate-y-0');
+        banner.classList.add('opacity-0', 'translate-y-2');
+      }, 3200);
+    }
+
+    function formatCurrency(num) {
+      const n = Number(num) || 0;
+      return `¥${Number.isInteger(n) ? n : n.toFixed(2)}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // 视图切换
+    function switchView(viewName) {
+      appState.currentView = viewName;
+      if (viewName === 'essays') {
+        appState.activeFilter = 'essay';
+      } else if (viewName === 'salon') {
+        appState.activeFilter = 'video';
+      } else if (viewName === 'feed' && (appState.activeFilter === 'essay' || appState.activeFilter === 'video')) {
+        // 切回精选动态时保留用户手动筛选或置为 all
+      }
+      saveState();
+      renderAll();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderAll() {
+      renderNavAndHeader();
+      renderUserWidget();
+      renderSidebarIdentity();
+      renderFeaturedCreators();
+
+      const streamView = document.getElementById('streamView');
+      const studioView = document.getElementById('studioView');
+      const editorialHeader = document.getElementById('editorialHeader');
+
+      if (appState.currentView === 'studio') {
+        streamView.classList.add('hidden');
+        editorialHeader.classList.add('hidden');
+        studioView.classList.remove('hidden');
+        renderStudio();
+      } else {
+        studioView.classList.add('hidden');
+        editorialHeader.classList.remove('hidden');
+        streamView.classList.remove('hidden');
+        renderPosts();
+      }
+    }
+
+    function renderNavAndHeader() {
+      document.querySelectorAll('.nav-pill').forEach((btn) => {
+        const isActive = btn.dataset.nav === appState.currentView;
+        btn.className = btn.className
+          .replace(/\bbg-charcoal-900\b|\btext-white\b|\bshadow-sm\b|\btext-charcoal-700\b|\bhover:bg-white\/60\b/g, '')
+          .trim();
+        if (isActive) {
+          btn.classList.add('bg-charcoal-900', 'text-white', 'shadow-sm');
+        } else {
+          btn.classList.add('text-charcoal-700', 'hover:bg-white/60');
+        }
+      });
+
+      const heroTitle = document.getElementById('heroTitle');
+      const heroSubtitle = document.getElementById('heroSubtitle');
+      if (appState.currentView === 'essays') {
+        heroTitle.innerHTML = '沉浸式<span class="gold-gradient-text">深度长文与付费阅览</span>';
+        heroSubtitle.textContent = '慢读长篇思辨与行业洞察，支持单篇解锁阅读与直接打赏作者。';
+      } else if (appState.currentView === 'salon') {
+        heroTitle.innerHTML = '臻叙<span class="gold-gradient-text">私人影像沙龙</span>';
+        heroSubtitle.textContent = '欣赏独立视觉短片，或上传本地视频文件实时播放并开启观众打赏。';
+      } else {
+        heroTitle.innerHTML = '以从容文字与影像，<span class="gold-gradient-text">叙写值得珍藏的时代</span>';
+        heroSubtitle.textContent = '汇聚短文札记、付费深度长文与高清影像沙龙。支持本地视频直传、多渠道收银台结算与创作者分成体系。';
+      }
+
+      document.querySelectorAll('.filter-chip').forEach((chip) => {
+        const active = chip.dataset.filter === appState.activeFilter;
+        chip.className = 'filter-chip px-3.5 py-1.5 rounded-full text-xs font-medium transition-all cursor-pointer ' + (
+          active
+            ? 'bg-champagne-500 text-white shadow-sm'
+            : 'bg-ivory-100 text-charcoal-700 border border-champagne-400/20 hover:bg-champagne-100'
+        );
+      });
+    }
+
+    function renderUserWidget() {
+      const container = document.getElementById('userAccountWidget');
+      if (!container) return;
+
+      if (appState.currentUser) {
+        const u = appState.currentUser;
+        container.innerHTML = `
+          <button
+            type="button"
+            onclick="openAuthModal()"
+            class="flex items-center gap-2.5 pl-1.5 pr-3 py-1 rounded-full bg-white border border-champagne-400/35 hover:border-champagne-500 transition-all shadow-sm"
+          >
+            <span class="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-gradient-to-br from-champagne-300 to-champagne-600 text-white text-xs font-semibold flex items-center justify-center">
+              ${escapeHtml(u.name.slice(0, 1))}
+            </span>
+            <div class="text-left hidden sm:block leading-tight">
+              <div class="text-xs font-semibold text-charcoal-900">${escapeHtml(u.name)}</div>
+              <div class="text-[10px] text-champagne-700">已记忆档案</div>
+            </div>
+          </button>
+        `;
+      } else {
+        container.innerHTML = `
+          <button
+            type="button"
+            onclick="openAuthModal()"
+            class="px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-charcoal-900 text-ivory-50 hover:bg-charcoal-800 transition-colors"
+          >
+            注册 / 登录
+          </button>
+        `;
+      }
+    }
+
+    function renderSidebarIdentity() {
+      const card = document.getElementById('sidebarIdentityCard');
+      if (!card) return;
+
+      if (appState.currentUser) {
+        const u = appState.currentUser;
+        const mySpent = appState.ledger
+          .filter((item) => item.payer === u.name)
+          .reduce((sum, item) => sum + Number(item.grossAmount || 0), 0);
+
+        card.innerHTML = `
+          <div class="flex items-center gap-3.5 mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-champagne-300 via-champagne-400 to-champagne-600 text-white font-serifDisplay text-xl font-semibold flex items-center justify-center shadow-sm">
+              ${escapeHtml(u.name.slice(0, 1))}
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-2">
+                <h3 class="font-semibold text-sm sm:text-base text-charcoal-900 truncate">${escapeHtml(u.name)}</h3>
+                <span class="px-2 py-0.5 rounded-full text-[10px] bg-champagne-100 text-champagne-700 font-medium shrink-0">会员已记忆</span>
+              </div>
+              <p class="text-xs text-charcoal-500 truncate mt-0.5">${escapeHtml(u.bio || u.handle || '臻叙注册读者与创作者')}</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-2 py-3 px-3 rounded-2xl bg-ivory-100 border border-champagne-400/15 text-center mb-4">
+            <div>
+              <div class="text-sm font-semibold text-charcoal-900">${appState.unlockedEssayIds.length}</div>
+              <div class="text-[11px] text-charcoal-500">已解锁长文</div>
+            </div>
+            <div>
+              <div class="text-sm font-semibold text-charcoal-900">${appState.bookmarkedPostIds.length}</div>
+              <div class="text-[11px] text-charcoal-500">已收藏</div>
+            </div>
+            <div>
+              <div class="text-sm font-semibold text-champagne-700">${formatCurrency(mySpent)}</div>
+              <div class="text-[11px] text-charcoal-500">累计支持</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="switchView('studio')" class="flex-1 gold-btn py-2.5 rounded-xl text-xs font-medium">
+              进入创作中心
+            </button>
+            <button type="button" onclick="openAuthModal()" class="px-3.5 py-2.5 rounded-xl text-xs font-medium bg-ivory-200 hover:bg-champagne-100 text-charcoal-800 transition-colors">
+              账号设置
+            </button>
+          </div>
+        `;
+      } else {
+        const hasSaved = appState.savedProfiles && appState.savedProfiles.length > 0;
+        card.innerHTML = `
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold tracking-wider uppercase text-champagne-700">PERSONAL MEMORY</span>
+            <span class="text-[11px] text-charcoal-500">游客浏览中</span>
+          </div>
+          <h3 class="font-serifDisplay text-xl font-semibold text-charcoal-900">注册账号，留存您的阅览与支持轨迹</h3>
+          <p class="text-xs text-charcoal-600 leading-relaxed mt-1.5 mb-4">
+            注册后系统将自动记忆您的个人档案、解锁的长文、打赏记录与发布作品，下次访问无需重新填写。
+          </p>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <button type="button" onclick="openAuthModal()" class="flex-1 gold-btn py-2.5 px-4 rounded-xl text-xs font-medium shadow-goldGlow">
+              立即注册 / 登录
+            </button>
+            ${hasSaved ? `
+              <button type="button" onclick="quickRestoreLastProfile()" class="py-2.5 px-3.5 rounded-xl text-xs font-medium bg-ivory-200 hover:bg-champagne-100 text-charcoal-800 transition-colors">
+                一键召回档案
+              </button>
+            ` : ''}
+          </div>
+        `;
+      }
+    }
+
+    function renderFeaturedCreators() {
+      const listEl = document.getElementById('featuredCreatorsList');
+      if (!listEl) return;
+
+      listEl.innerHTML = Object.values(DEFAULT_CREATORS)
+        .map((c) => {
+          const earned = appState.ledger
+            .filter((item) => item.creatorName === c.name)
+            .reduce((sum, item) => sum + Number(item.creatorNet || 0), 0);
+          return `
+            <div class="flex items-center justify-between gap-3 pb-3.5 border-b border-champagne-400/15 last:border-none last:pb-0">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-2xl bg-gradient-to-br ${c.avatarBg} text-white font-serifDisplay font-semibold flex items-center justify-center shrink-0">
+                  ${c.initials}
+                </div>
+                <div class="min-w-0">
+                  <div class="text-sm font-semibold text-charcoal-900 truncate">${escapeHtml(c.name)}</div>
+                  <div class="text-xs text-charcoal-500 truncate">${escapeHtml(c.title)}</div>
+                </div>
+              </div>
+              <button
+                type="button"
+                onclick="openCheckoutModal({ mode: 'tip', creatorName: '${escapeHtml(c.name)}', postTitle: '${escapeHtml(c.name)} 创作基金', suggestedAmount: 20 })"
+                class="shrink-0 px-3 py-1.5 rounded-full text-xs font-medium bg-champagne-100 hover:bg-champagne-200 text-champagne-700 transition-colors"
+              >
+                打赏 · ${formatCurrency(earned)}
+              </button>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    function getFilteredPosts() {
+      const q = (appState.searchQuery || '').trim().toLowerCase();
+      return appState.posts.filter((post) => {
+        if (appState.activeFilter === 'short' && post.type !== 'short') return false;
+        if (appState.activeFilter === 'essay' && post.type !== 'essay') return false;
+        if (appState.activeFilter === 'video' && post.type !== 'video') return false;
+        if (appState.activeFilter === 'paid' && !post.isPaid) return false;
+        if (!q) return true;
+        const hay = `${post.title} ${post.excerpt} ${post.body} ${post.authorName} ${post.tag || ''}`.toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    function renderPosts() {
+      const container = document.getElementById('postsContainer');
+      const countLabel = document.getElementById('contentCountLabel');
+      if (!container) return;
+
+      const filtered = getFilteredPosts();
+      if (countLabel) countLabel.textContent = `共 ${filtered.length} 篇精选内容`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="editorial-card rounded-3xl p-10 text-center">
+            <p class="font-serifDisplay text-2xl text-charcoal-800 mb-2">暂无符合筛选条件的作品</p>
+            <p class="text-xs sm:text-sm text-charcoal-500 mb-5">您可以尝试切换分类筛选、清空搜索词，或亲自发布一篇新作品。</p>
+            <button type="button" onclick="resetFilters()" class="gold-btn px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-medium">
+              查看全部精选
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered
+        .map((post) => {
+          const isLiked = appState.likedPostIds.includes(post.id);
+          const isBookmarked = appState.bookmarkedPostIds.includes(post.id);
+          const isUnlocked = !post.isPaid || appState.unlockedEssayIds.includes(post.id) || (appState.currentUser && post.authorName === appState.currentUser.name);
+
+          const typeBadgeMap = {
+            short: { label: '短文札记', cls: 'bg-ivory-200 text-charcoal-700 border-champagne-400/25' },
+            essay: { label: '深度长文', cls: 'bg-champagne-100 text-champagne-700 border-champagne-400/35' },
+            video: { label: '影像沙龙', cls: 'bg-charcoal-900 text-champagne-200 border-charcoal-800' },
+          };
+          const badge = typeBadgeMap[post.type] || typeBadgeMap.short;
+
+          let mediaBlock = '';
+          if (post.type === 'video' && post.videoUrl) {
+            mediaBlock = `
+              <div class="mt-4 rounded-2xl overflow-hidden bg-charcoal-950 border border-champagne-400/25 shadow-inner">
+                <video
+                  src="${escapeHtml(post.videoUrl)}"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  class="w-full max-h-[420px] object-cover bg-charcoal-900"
+                ></video>
+                <div class="px-4 py-2.5 bg-charcoal-900 text-ivory-200 flex items-center justify-between text-xs">
+                  <span class="truncate">${escapeHtml(post.videoFileName || '臻叙影像沙龙作品')}</span>
+                  <span class="text-champagne-300 shrink-0 ml-2">${post.isLocalVideo ? '本地直传视频' : '高清沙龙片源'}</span>
+                </div>
+              </div>
+            `;
+          }
+
+          let bodyBlock = '';
+          if (post.type === 'essay' && post.isPaid && !isUnlocked) {
+            bodyBlock = `
+              <div class="mt-4 relative rounded-2xl bg-ivory-100/80 border border-champagne-400/25 p-5 overflow-hidden">
+                <p class="font-serifBody text-sm sm:text-base leading-relaxed text-charcoal-700">
+                  ${escapeHtml(post.excerpt)}
+                </p>
+                <p class="font-serifBody text-sm sm:text-base leading-relaxed text-charcoal-600 mt-3 blur-[3px] select-none">
+                  ${escapeHtml(post.body.slice(0, 140))}...
+                </p>
+                <div class="paywall-fade pt-8 pb-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div>
+                    <div class="text-xs font-semibold text-champagne-700">付费深度长文 · 全文解锁后畅读</div>
+                    <div class="text-[11px] text-charcoal-500">解锁价格 ${formatCurrency(post.price)} · 支持微信 / 支付宝 / 银行卡 / 数字资产</div>
+                  </div>
+                  <button
+                    type="button"
+                    onclick="openCheckoutModal({ mode: 'unlock', postId: '${post.id}', creatorName: '${escapeHtml(post.authorName)}', postTitle: '${escapeHtml(post.title)}', suggestedAmount: ${Number(post.price || 18)} })"
+                    class="gold-btn px-4 py-2.5 rounded-xl text-xs font-medium shadow-goldGlow shrink-0"
+                  >
+                    ${formatCurrency(post.price)} 解锁全文
+                  </button>
+                </div>
+              </div>
+            `;
+          } else {
+            const paragraphs = String(post.body || post.excerpt || '')
+              .split(/\n+/)
+              .filter(Boolean)
+              .map((p) => `<p class="mb-3 last:mb-0">${escapeHtml(p)}</p>`)
+              .join('');
+
+            bodyBlock = `
+              <div class="mt-4 font-serifBody text-sm sm:text-[15.5px] leading-[1.9] text-charcoal-800">
+                ${paragraphs}
+              </div>
+            `;
+          }
+
+          return `
+            <article class="editorial-card rounded-3xl p-6 sm:p-7 animate-fade-up">
+              <!-- 作者信息头 -->
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-champagne-200 via-champagne-400 to-champagne-600 text-white font-serifDisplay text-lg font-semibold flex items-center justify-center shrink-0">
+                    ${escapeHtml(post.authorInitials || post.authorName.slice(0, 1))}
+                  </div>
+                  <div>
+                    <div class="flex flex-wrap items-center gap-2">
+                      <span class="font-semibold text-sm sm:text-base text-charcoal-900">${escapeHtml(post.authorName)}</span>
+                      <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium border ${badge.cls}">${badge.label}</span>
+                      ${post.isPaid ? `<span class="px-2 py-0.5 rounded-full text-[11px] bg-champagne-100 text-champagne-700 font-medium">${isUnlocked ? '已解锁' : formatCurrency(post.price)}</span>` : ''}
+                    </div>
+                    <div class="text-xs text-charcoal-500 mt-0.5">
+                      ${escapeHtml(post.authorTitle || '臻叙创作者')} · ${escapeHtml(post.createdAt)} ${post.tag ? `· #${escapeHtml(post.tag)}` : ''}
+                    </div>
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  onclick="openReaderModal('${post.id}')"
+                  class="text-xs font-medium text-champagne-700 hover:text-charcoal-900 px-3 py-1.5 rounded-xl hover:bg-ivory-200/80 transition-colors shrink-0"
+                >
+                  展开阅览
+                </button>
+              </div>
+
+              <!-- 标题 -->
+              <h2
+                onclick="openReaderModal('${post.id}')"
+                class="mt-4 font-serifDisplay text-2xl sm:text-[26px] font-semibold text-charcoal-900 leading-snug cursor-pointer hover:text-champagne-700 transition-colors"
+              >
+                ${escapeHtml(post.title)}
+              </h2>
+
+              ${mediaBlock}
+              ${bodyBlock}
+
+              <!-- 底部互动与香槟金打赏栏 -->
+              <div class="mt-6 pt-4 border-t border-champagne-400/15 flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2 sm:gap-3">
+                  <button
+                    type="button"
+                    onclick="toggleLike('${post.id}')"
+                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium transition-colors ${
+                      isLiked ? 'bg-champagne-200/80 text-charcoal-900' : 'bg-ivory-100 hover:bg-ivory-200 text-charcoal-700'
+                    }"
+                  >
+                    <span>${isLiked ? '♥' : '♡'}</span>
+                    <span>${post.likes}</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onclick="openReaderModal('${post.id}')"
+                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-ivory-100 hover:bg-ivory-200 text-charcoal-700 transition-colors"
+                  >
+                    <span>留言</span>
+                    <span>${(post.comments || []).length}</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onclick="toggleBookmark('${post.id}')"
+                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium transition-colors ${
+                      isBookmarked ? 'bg-champagne-200/80 text-champagne-700' : 'bg-ivory-100 hover:bg-ivory-200 text-charcoal-700'
+                    }"
+                  >
+                    <span>${isBookmarked ? '已收藏' : '收藏'}</span>
+                  </button>
+                </div>
+
+                <button
+                  type="button"
+                  onclick="openCheckoutModal({ mode: 'tip', postId: '${post.id}', creatorName: '${escapeHtml(post.authorName)}', postTitle: '${escapeHtml(post.title)}', suggestedAmount: 18 })"
+                  class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl text-xs font-semibold bg-gradient-to-r from-champagne-100 to-champagne-200/80 hover:from-champagne-200 hover:to-champagne-300/70 text-champagne-700 border border-champagne-400/35 transition-all"
+                >
+                  <span>✦ 打赏创作者</span>
+                  <span class="text-charcoal-800">(${formatCurrency(post.tipsTotal || 0)})</span>
+                </button>
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+    }
+
+    function resetFilters() {
+      appState.activeFilter = 'all';
+      appState.searchQuery = '';
+      const searchInput = document.getElementById('searchInput');
+      if (searchInput) searchInput.value = '';
+      saveState();
+      renderAll();
+    }
+
+    function toggleLike(postId) {
+      const post = appState.posts.find((p) => p.id === postId);
+      if (!post) return;
+      const idx = appState.likedPostIds.indexOf(postId);
+      if (idx >= 0) {
+        appState.likedPostIds.splice(idx, 1);
+        post.likes = Math.max(0, (post.likes || 0) - 1);
+      } else {
+        appState.likedPostIds.push(postId);
+        post.likes = (post.likes || 0) + 1;
+      }
+      saveState();
+      renderPosts();
+    }
+
+    function toggleBookmark(postId) {
+      const post = appState.posts.find((p) => p.id === postId);
+      if (!post) return;
+      const idx = appState.bookmarkedPostIds.indexOf(postId);
+      if (idx >= 0) {
+        appState.bookmarkedPostIds.splice(idx, 1);
+        post.bookmarks = Math.max(0, (post.bookmarks || 0) - 1);
+        showToast('已从收藏夹移除');
+      } else {
+        appState.bookmarkedPostIds.push(postId);
+        post.bookmarks = (post.bookmarks || 0) + 1;
+        showToast('已收藏至臻叙个人档案');
+      }
+      saveState();
+      renderPosts();
+      renderSidebarIdentity();
+    }
+
+    // 阅读器弹窗
+    function openReaderModal(postId) {
+      const post = appState.posts.find((p) => p.id === postId);
+      if (!post) return;
+      const isUnlocked = !post.isPaid || appState.unlockedEssayIds.includes(post.id) || (appState.currentUser && post.authorName === appState.currentUser.name);
+
+      const modal = document.getElementById('readerModal');
+      const content = document.getElementById('readerModalContent');
+      if (!modal || !content) return;
+
+      const commentsHtml = (post.comments || []).length
+        ? post.comments
+            .map(
+              (c) => `
+              <div class="p-3.5 rounded-2xl bg-ivory-100 border border-champagne-400/15">
+                <div class="flex items-center justify-between text-xs mb-1">
+                  <span class="font-semibold text-charcoal-900">${escapeHtml(c.author)}</span>
+                  <span class="text-charcoal-500">${escapeHtml(c.time)}</span>
+                </div>
+                <p class="text-xs sm:text-sm text-charcoal-700">${escapeHtml(c.text)}</p>
+              </div>
+            `
+            )
+            .join('')
+        : `<p class="text-xs text-charcoal-500">暂无留言，欢迎留下您的第一条思考。</p>`;
+
+      const bodyRender = !isUnlocked
+        ? `
+          <div class="rounded-2xl bg-ivory-200/75 border border-champagne-400/30 p-6 text-center space-y-3 my-5">
+            <p class="font-serifDisplay text-xl text-charcoal-900">本文为付费深度长文（${formatCurrency(post.price)}）</p>
+            <p class="text-xs text-charcoal-600 max-w-md mx-auto">${escapeHtml(post.excerpt)}</p>
+            <button
+              type="button"
+              onclick="closeModal('readerModal'); openCheckoutModal({ mode: 'unlock', postId: '${post.id}', creatorName: '${escapeHtml(post.authorName)}', postTitle: '${escapeHtml(post.title)}', suggestedAmount: ${Number(post.price || 18)} })"
+              class="gold-btn px-6 py-2.5 rounded-2xl text-xs sm:text-sm font-medium shadow-goldGlow"
+            >
+              立即支付 ${formatCurrency(post.price)} 解锁全文
+            </button>
+          </div>
+        `
+        : `
+          <div class="font-serifBody text-base sm:text-lg leading-[1.95] text-charcoal-800 space-y-4 my-6">
+            ${String(post.body || post.excerpt || '')
+              .split(/\n+/)
+              .filter(Boolean)
+              .map((p) => `<p>${escapeHtml(p)}</p>`)
+              .join('')}
+          </div>
+        `;
+
+      const videoRender = post.type === 'video' && post.videoUrl
+        ? `
+          <div class="my-5 rounded-2xl overflow-hidden bg-charcoal-950 border border-champagne-400/25">
+            <video src="${escapeHtml(post.videoUrl)}" controls playsinline class="w-full max-h-[440px] object-cover"></video>
+          </div>
+        `
+        : '';
+
+      content.innerHTML = `
+        <div class="text-xs text-champagne-700 font-medium tracking-wider uppercase mb-2">${escapeHtml(post.tag || '臻叙精选')}</div>
+        <h2 class="font-serifDisplay text-2xl sm:text-4xl font-semibold text-charcoal-900 leading-tight">${escapeHtml(post.title)}</h2>
+        <div class="mt-3 pb-4 border-b border-champagne-400/20 flex flex-wrap items-center justify-between gap-2 text-xs text-charcoal-600">
+          <span>作者：<strong>${escapeHtml(post.authorName)}</strong> · ${escapeHtml(post.authorTitle || '')}</span>
+          <span>${escapeHtml(post.createdAt)}</span>
+        </div>
+
+        ${videoRender}
+        ${bodyRender}
+
+        <div class="mt-6 pt-5 border-t border-champagne-400/20 flex flex-wrap items-center justify-between gap-3">
+          <button
+            type="button"
+            onclick="openCheckoutModal({ mode: 'tip', postId: '${post.id}', creatorName: '${escapeHtml(post.authorName)}', postTitle: '${escapeHtml(post.title)}', suggestedAmount: 20 })"
+            class="gold-btn px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-medium shadow-goldGlow"
+          >
+            ✦ 随喜打赏 ${escapeHtml(post.authorName)}
+          </button>
+          <span class="text-xs text-charcoal-500">累计获赏：${formatCurrency(post.tipsTotal || 0)}</span>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-champagne-400/20">
+          <h3 class="font-serifDisplay text-xl font-semibold text-charcoal-900 mb-3">读者交流</h3>
+          <div class="space-y-2.5 mb-4">${commentsHtml}</div>
+          <form onsubmit="submitComment(event, '${post.id}')" class="flex gap-2">
+            <input
+              id="commentInput_${post.id}"
+              type="text"
+              required
+              placeholder="写下您的读后感..."
+              class="flex-1 px-4 py-2.5 rounded-2xl bg-white border border-champagne-400/30 text-sm focus:outline-none focus:border-champagne-500"
+            />
+            <button type="submit" class="px-5 py-2.5 rounded-2xl bg-charcoal-900 text-white text-xs sm:text-sm font-medium hover:bg-charcoal-800">
+              发送
+            </button>
+          </form>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function submitComment(event, postId) {
+      event.preventDefault();
+      const input = document.getElementById(`commentInput_${postId}`);
+      if (!input || !input.value.trim()) return;
+      const post = appState.posts.find((p) => p.id === postId);
+      if (!post) return;
+      const authorName = appState.currentUser ? appState.currentUser.name : '臻叙访客';
+      post.comments = post.comments || [];
+      post.comments.push({
+        id: 'c-' + Date.now(),
+        author: authorName,
+        text: input.value.trim(),
+        time: '刚刚',
+      });
+      saveState();
+      renderPosts();
+      openReaderModal(postId);
+      showToast('留言已发表');
+    }
+
+    // 收银台弹窗（支持多种付款方式 + 创作者分成与克制的服务费核算）
+    let activeCheckoutOrder = null;
+    let selectedPaymentMethod = '微信支付';
+
+    function openCheckoutModal(order) {
+      activeCheckoutOrder = order;
+      selectedPaymentMethod = '微信支付';
+      renderCheckoutBody();
+      const modal = document.getElementById('checkoutModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function renderCheckoutBody() {
+      const box = document.getElementById('checkoutModalContent');
+      if (!box || !activeCheckoutOrder) return;
+
+      const isUnlock = activeCheckoutOrder.mode === 'unlock';
+      const defaultAmt = Number(activeCheckoutOrder.suggestedAmount || 18);
+      const feeRate = Number(appState.platformFeeRate ?? 12);
+
+      const methods = [
+        { id: '微信支付', label: '微信支付', sub: '扫码 / 移动端快捷支付' },
+        { id: '支付宝', label: '支付宝', sub: '花呗 / 余额 / 快捷支付' },
+        { id: '银行卡 / Apple Pay', label: '银联 / 信用卡', sub: '借记卡 / 信用卡 / Apple Pay' },
+        { id: '数字资产 (USDC)', label: '数字资产结算', sub: 'USDC / 跨境多币种通道' },
+      ];
+
+      box.innerHTML = `
+        <div class="text-xs tracking-[0.2em] uppercase text-champagne-700 font-semibold mb-1">
+          ${isUnlock ? 'ARTICLE UNLOCK CHECKOUT' : 'CREATOR PATRONAGE'}
+        </div>
+        <h3 class="font-serifDisplay text-2xl sm:text-3xl font-semibold text-charcoal-900">
+          ${isUnlock ? '解锁深度长文全文' : `打赏创作者 · ${escapeHtml(activeCheckoutOrder.creatorName)}`}
+        </h3>
+        <p class="text-xs sm:text-sm text-charcoal-600 mt-1">
+          作品：《${escapeHtml(activeCheckoutOrder.postTitle)}》
+        </p>
+
+        ${!isUnlock ? `
+          <div class="mt-5">
+            <label class="block text-xs font-semibold text-charcoal-700 mb-2">选择打赏金额（CNY）</label>
+            <div class="grid grid-cols-4 gap-2 mb-3">
+              ${[8, 18, 58, 128]
+                .map(
+                  (amt) => `
+                  <button
+                    type="button"
+                    onclick="setCheckoutAmount(${amt})"
+                    class="checkout-amt-btn py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all ${
+                      defaultAmt === amt
+                        ? 'bg-champagne-500 text-white border-champagne-500'
+                        : 'bg-white text-charcoal-800 border-champagne-400/25 hover:bg-champagne-100'
+                    }"
+                  >
+                    ¥${amt}
+                  </button>
+                `
+                )
+                .join('')}
+            </div>
+            <input
+              id="checkoutAmountInput"
+              type="number"
+              min="1"
+              max="50000"
+              step="1"
+              value="${defaultAmt}"
+              oninput="updateCheckoutBreakdown()"
+              class="w-full px-4 py-2.5 rounded-2xl bg-white border border-champagne-400/30 text-sm font-semibold text-charcoal-900 focus:outline-none focus:border-champagne-500"
+            />
+          </div>
+        ` : `
+          <input id="checkoutAmountInput" type="hidden" value="${defaultAmt}" />
+        `}
+
+        <!-- 付款方式选择 -->
+        <div class="mt-5">
+          <label class="block text-xs font-semibold text-charcoal-700 mb-2">选择付款方式</label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${methods
+              .map(
+                (m) => `
+                <button
+                  type="button"
+                  onclick="selectPayMethod('${m.id}')"
+                  class="p-3 rounded-2xl border text-left transition-all ${
+                    selectedPaymentMethod === m.id
+                      ? 'bg-champagne-100/90 border-champagne-500 shadow-sm'
+                      : 'bg-white border-champagne-400/20 hover:border-champagne-300'
+                  }"
+                >
+                  <div class="text-xs sm:text-sm font-semibold text-charcoal-900">${m.label}</div>
+                  <div class="text-[11px] text-charcoal-500 mt-0.5">${m.sub}</div>
+                </button>
+              `
+              )
+              .join('')}
+          </div>
+        </div>
+
+        <!-- 分成与结算明细（克制体现平台运营与结算服务费） -->
+        <div id="checkoutBreakdownBox" class="mt-5 rounded-2xl bg-ivory-200/80 border border-champagne-400/20 p-4 text-xs space-y-1.5">
+          <!-- 动态计算 -->
+        </div>
+
+        <button
+          type="button"
+          onclick="confirmPayment()"
+          class="mt-6 w-full gold-btn py-3.5 rounded-2xl text-sm font-semibold shadow-goldGlow"
+        >
+          确认通过 ${escapeHtml(selectedPaymentMethod)} 支付
+        </button>
+      `;
+
+      updateCheckoutBreakdown();
+    }
+
+    function setCheckoutAmount(amt) {
+      const input = document.getElementById('checkoutAmountInput');
+      if (input) input.value = amt;
+      document.querySelectorAll('.checkout-amt-btn').forEach((btn) => {
+        const active = Number(btn.textContent.replace('¥', '')) === Number(amt);
+        btn.className = 'checkout-amt-btn py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all ' + (
+          active
+            ? 'bg-champagne-500 text-white border-champagne-500'
+            : 'bg-white text-charcoal-800 border-champagne-400/25 hover:bg-champagne-100'
+        );
+      });
+      updateCheckoutBreakdown();
+    }
+
+    function selectPayMethod(method) {
+      selectedPaymentMethod = method;
+      renderCheckoutBody();
+    }
+
+    function updateCheckoutBreakdown() {
+      const input = document.getElementById('checkoutAmountInput');
+      const box = document.getElementById('checkoutBreakdownBox');
+      if (!input || !box) return;
+      const gross = Math.max(1, Number(input.value || 0));
+      const feeRate = Number(appState.platformFeeRate ?? 12);
+      const fee = Number(((gross * feeRate) / 100).toFixed(2));
+      const creatorNet = Number((gross - fee).toFixed(2));
+
+      box.innerHTML = `
+        <div class="flex justify-between text-charcoal-700">
+          <span>订单应付总额</span>
+          <span class="font-semibold text-charcoal-900">${formatCurrency(gross)}</span>
+        </div>
+        <div class="flex justify-between text-charcoal-600">
+          <span>创作者分成所得（${100 - feeRate}%）</span>
+          <span class="font-semibold text-champagne-700">${formatCurrency(creatorNet)}</span>
+        </div>
+        <div class="flex justify-between text-charcoal-500 text-[11px] pt-1 border-t border-champagne-400/15">
+          <span>平台技术与结算服务费（${feeRate}%）</span>
+          <span>${formatCurrency(fee)}</span>
+        </div>
+      `;
+    }
+
+    function confirmPayment() {
+      const input = document.getElementById('checkoutAmountInput');
+      const gross = Math.max(1, Number(input ? input.value : activeCheckoutOrder.suggestedAmount || 18));
+      const feeRate = Number(appState.platformFeeRate ?? 12);
+      const feeAmount = Number(((gross * feeRate) / 100).toFixed(2));
+      const creatorNet = Number((gross - feeAmount).toFixed(2));
+      const payerName = appState.currentUser ? appState.currentUser.name : '臻叙访客';
+
+      if (activeCheckoutOrder.mode === 'unlock' && activeCheckoutOrder.postId) {
+        if (!appState.unlockedEssayIds.includes(activeCheckoutOrder.postId)) {
+          appState.unlockedEssayIds.push(activeCheckoutOrder.postId);
+        }
+      }
+
+      if (activeCheckoutOrder.postId) {
+        const post = appState.posts.find((p) => p.id === activeCheckoutOrder.postId);
+        if (post && activeCheckoutOrder.mode === 'tip') {
+          post.tipsTotal = Number(((post.tipsTotal || 0) + gross).toFixed(2));
+        }
+      }
+
+      appState.ledger.unshift({
+        id: 'tx-' + Date.now(),
+        type: activeCheckoutOrder.mode === 'unlock' ? '长文解锁' : '打赏分成',
+        postTitle: activeCheckoutOrder.postTitle,
+        creatorName: activeCheckoutOrder.creatorName,
+        grossAmount: gross,
+        feeRate,
+        feeAmount,
+        creatorNet,
+        method: selectedPaymentMethod,
+        payer: payerName,
+        time: '刚刚',
+      });
+
+      saveState();
+      closeModal('checkoutModal');
+      renderAll();
+      showToast(
+        activeCheckoutOrder.mode === 'unlock'
+          ? `已通过 ${selectedPaymentMethod} 完成支付，长文全文已解锁`
+          : `已通过 ${selectedPaymentMethod} 打赏 ${formatCurrency(gross)}，创作者获得 ${formatCurrency(creatorNet)}`
+      );
+    }
+
+    // 用户注册 / 登录 / 档案记忆弹窗
+    function openAuthModal() {
+      renderAuthModalContent();
+      const modal = document.getElementById('authModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function renderAuthModalContent() {
+      const box = document.getElementById('authModalContent');
+      if (!box) return;
+
+      if (appState.currentUser) {
+        const u = appState.currentUser;
+        box.innerHTML = `
+          <div class="text-xs tracking-[0.2em] uppercase text-champagne-700 font-semibold mb-1">MEMBER PROFILE</div>
+          <h3 class="font-serifDisplay text-2xl font-semibold text-charcoal-900">已记忆您的个人档案</h3>
+          <p class="text-xs text-charcoal-500 mt-1">信息已保存在本地浏览器中，刷新页面依然保留。</p>
+
+          <form onsubmit="updateUserProfile(event)" class="mt-5 space-y-4">
+            <div>
+              <label class="block text-xs font-medium text-charcoal-700 mb-1">昵称 / 署名</label>
+              <input id="profileNameInput" type="text" required value="${escapeHtml(u.name)}" class="w-full px-4 py-2.5 rounded-2xl bg-white border border-champagne-400/30 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-charcoal-700 mb-1">邮箱或账号标识</label>
+              <input id="profileEmailInput" type="text" value="${escapeHtml(u.email || '')}" class="w-full px-4 py-2.5 rounded-2xl bg-white border border-champagne-400/30 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-charcoal-700 mb-1">个人简介</label>
+              <textarea id="profileBioInput" rows="2" class="w-full px-4 py-2.5 rounded-2xl bg-white border border-champagne-400/30 text-sm">${escapeHtml(u.bio || '')}</textarea>
+            </div>
+            <div class="flex items-center justify-between gap-3 pt-2">
+              <button type="button" onclick="logoutCurrentUser()" class="px-4 py-2.5 rounded-2xl text-xs font-medium bg-ivory-200 hover:bg-champagne-200 text-charcoal-800">
+                退出当前账号
+              </button>
+              <button type="submit" class="gold-btn px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-medium">
+                保存并记忆修改
+              </button>
+            </div>
+          </form>
+        `;
+      } else {
+        const savedListHtml = (appState.savedProfiles || []).length
+          ? `
+            <div class="mt-5 pt-4 border-t border-champagne-400/20">
+              <div class="text-xs font-semibold text-charcoal-700 mb-2">已记忆的历史账号（点击一键登录）</div>
+              <div class="space-y-2 max-h-32 overflow-y-auto custom-scrollbar">
+                ${appState.savedProfiles
+                  .map(
+                    (p, idx) => `
+                    <button
+                      type="button"
+                      onclick="loginSavedProfile(${idx})"
+                      class="w-full flex items-center justify-between px-3.5 py-2 rounded-xl bg-white hover:bg-champagne-100 border border-champagne-400/20 text-left text-xs transition-colors"
+                    >
+                      <span class="font-semibold text-charcoal-900">${escapeHtml(p.name)}</span>
+                      <span class="text-charcoal-500 truncate ml-2">${escapeHtml(p.email || '臻叙会员')}</span>
+                    </button>
+                  `
+                  )
+                  .join('')}
+              </div>
+            </div>
+          `
+          : '';
+
+        box.innerHTML = `
+          <div class="text-xs tracking-[0.2em] uppercase text-champagne-700 font-semibold mb-1">REGISTER &amp; REMEMBER</div>
+          <h3 class="font-serifDisplay text-2xl sm:text-3xl font-semibold text-charcoal-900">注册臻叙账号</h3>
+          <p class="text-xs text-charcoal-600 mt-1">填写信息即可完成注册，系统将自动记忆您的档案、解锁记录与发布内容。</p>
+
+          <form onsubmit="registerAndRememberUser(event)" class="mt-5 space-y-4">
+            <div>
+              <label for="regName" class="block text-xs font-medium text-charcoal-700 mb-1">您的称呼 / 笔名 *</label>
+              <input id="regName" type="text" required placeholder="例如：陈清晏" class="w-full px-4 py-2.5 rounded-2xl bg-white border border-champagne-400/30 text-sm focus:outline-none focus:border-champagne-500" />
+            </div>
+            <div>
+              <label for="regEmail" class="block text-xs font-medium text-charcoal-700 mb-1">电子邮箱或手机号 *</label>
+              <input id="regEmail" type="text" required placeholder="name@example.com" class="w-full px-4 py-2.5 rounded-2xl bg-white border border-champagne-400/30 text-sm focus:outline-none focus:border-champagne-500" />
+            </div>
+            <div>
+              <label for="regBio" class="block text-xs font-medium text-charcoal-700 mb-1">兴趣或创作方向（可选）</label>
+              <input id="regBio" type="text" placeholder="例如：偏爱商业长文、建筑摄影与独立电影" class="w-full px-4 py-2.5 rounded-2xl bg-white border border-champagne-400/30 text-sm focus:outline-none focus:border-champagne-500" />
+            </div>
+            <button type="submit" class="w-full gold-btn py-3 rounded-2xl text-sm font-semibold shadow-goldGlow">
+              完成注册并记忆信息
+            </button>
+          </form>
+
+          ${savedListHtml}
+        `;
+      }
+    }
+
+    function registerAndRememberUser(event) {
+      event.preventDefault();
+      const name = document.getElementById('regName').value.trim();
+      const email = document.getElementById('regEmail').value.trim();
+      const bio = document.getElementById('regBio').value.trim();
+      if (!name) return;
+
+      const profile = {
+        id: 'u-' + Date.now(),
+        name,
+        email,
+        bio: bio || '臻叙独立读者与创作者',
+        joinedAt: new Date().toLocaleDateString('zh-CN'),
+      };
+
+      appState.currentUser = profile;
+      appState.savedProfiles = appState.savedProfiles || [];
+      const existingIdx = appState.savedProfiles.findIndex((p) => p.name === name || (email && p.email === email));
+      if (existingIdx >= 0) {
+        appState.savedProfiles[existingIdx] = profile;
+      } else {
+        appState.savedProfiles.unshift(profile);
+      }
+
+      saveState();
+      closeModal('authModal');
+      renderAll();
+      showToast(`欢迎您，${name}！您的个人档案已记忆`);
+    }
+
+    function updateUserProfile(event) {
+      event.preventDefault();
+      if (!appState.currentUser) return;
+      const name = document.getElementById('profileNameInput').value.trim();
+      const email = document.getElementById('profileEmailInput').value.trim();
+      const bio = document.getElementById('profileBioInput').value.trim();
+      if (!name) return;
+
+      appState.currentUser.name = name;
+      appState.currentUser.email = email;
+      appState.currentUser.bio = bio;
+
+      const idx = (appState.savedProfiles || []).findIndex((p) => p.id === appState.currentUser.id);
+      if (idx >= 0) appState.savedProfiles[idx] = { ...appState.currentUser };
+
+      saveState();
+      closeModal('authModal');
+      renderAll();
+      showToast('个人资料已更新并保存');
+    }
+
+    function loginSavedProfile(index) {
+      const p = appState.savedProfiles[index];
+      if (!p) return;
+      appState.currentUser = { ...p };
+      saveState();
+      closeModal('authModal');
+      renderAll();
+      showToast(`已恢复档案：${p.name}`);
+    }
+
+    function quickRestoreLastProfile() {
+      if (appState.savedProfiles && appState.savedProfiles.length > 0) {
+        loginSavedProfile(0);
+      }
+    }
+
+    function logoutCurrentUser() {
+      appState.currentUser = null;
+      saveState();
+      closeModal('authModal');
+      renderAll();
+      showToast('已退出当前登录，历史档案仍已记忆');
+    }
+
+    // 创作者发布与收益中心（Studio）
+    function setStudioPubType(type) {
+      studioPubType = type;
+      document.querySelectorAll('.pub-type-btn').forEach((btn) => {
+        const active = btn.dataset.pubType === type;
+        btn.className = 'pub-type-btn py-2.5 px-3 rounded-2xl border text-xs sm:text-sm font-medium transition-all ' + (
+          active
+            ? 'bg-charcoal-900 text-white border-charcoal-900 shadow-sm'
+            : 'bg-ivory-50 text-charcoal-700 border-champagne-400/25 hover:bg-champagne-100'
+        );
+      });
+
+      const essayBox = document.getElementById('essayPricingBox');
+      const videoBox = document.getElementById('videoUploadBox');
+      if (essayBox) essayBox.classList.toggle('hidden', type !== 'essay');
+      if (videoBox) videoBox.classList.toggle('hidden', type !== 'video');
+    }
+
+    function renderStudio() {
+      setStudioPubType(studioPubType);
+
+      const authorBadge = document.getElementById('studioAuthorBadge');
+      const currentAuthorName = appState.currentUser ? appState.currentUser.name : '臻叙访客（发布时自动记忆）';
+      if (authorBadge) authorBadge.textContent = `当前身份：${currentAuthorName}`;
+
+      const totalGross = appState.ledger.reduce((s, x) => s + Number(x.grossAmount || 0), 0);
+      const totalCreatorNet = appState.ledger.reduce((s, x) => s + Number(x.creatorNet || 0), 0);
+      const totalPlatformFee = appState.ledger.reduce((s, x) => s + Number(x.feeAmount || 0), 0);
+      const videoCount = appState.posts.filter((p) => p.type === 'video').length;
+
+      const metricsGrid = document.getElementById('studioMetricsGrid');
+      if (metricsGrid) {
+        metricsGrid.innerHTML = `
+          <div class="editorial-card rounded-3xl p-5">
+            <div class="text-xs text-charcoal-500">累计流水（打赏与解锁）</div>
+            <div class="font-serifDisplay text-3xl font-semibold text-charcoal-900 mt-1.5">${formatCurrency(totalGross)}</div>
+            <div class="text-[11px] text-champagne-700 mt-1">共 ${appState.ledger.length} 笔结算订单</div>
+          </div>
+          <div class="editorial-card rounded-3xl p-5">
+            <div class="text-xs text-charcoal-500">创作者分成净得</div>
+            <div class="font-serifDisplay text-3xl font-semibold text-champagne-700 mt-1.5">${formatCurrency(totalCreatorNet)}</div>
+            <div class="text-[11px] text-charcoal-500 mt-1">创作者分成比例 ${100 - Number(appState.platformFeeRate ?? 12)}%</div>
+          </div>
+          <div class="editorial-card rounded-3xl p-5">
+            <div class="text-xs text-charcoal-500">平台技术与结算服务费</div>
+            <div class="font-serifDisplay text-3xl font-semibold text-charcoal-800 mt-1.5">${formatCurrency(totalPlatformFee)}</div>
+            <div class="text-[11px] text-charcoal-500 mt-1">当前服务费率 ${Number(appState.platformFeeRate ?? 12)}%</div>
+          </div>
+          <div class="editorial-card rounded-3xl p-5">
+            <div class="text-xs text-charcoal-500">内容库规模</div>
+            <div class="font-serifDisplay text-3xl font-semibold text-charcoal-900 mt-1.5">${appState.posts.length} <span class="text-base font-sansUI font-normal text-charcoal-500">篇</span></div>
+            <div class="text-[11px] text-charcoal-500 mt-1">含 ${videoCount} 部沙龙视频</div>
+          </div>
+        `;
+      }
+
+      const ledgerList = document.getElementById('ledgerList');
+      if (ledgerList) {
+        ledgerList.innerHTML = appState.ledger
+          .map(
+            (tx) => `
+            <div class="p-3.5 rounded-2xl bg-ivory-100 border border-champagne-400/20 text-xs space-y-1.5">
+              <div class="flex items-center justify-between">
+                <span class="font-semibold text-charcoal-900">${escapeHtml(tx.type)} · ${escapeHtml(tx.creatorName)}</span>
+                <span class="font-semibold text-champagne-700">+${formatCurrency(tx.creatorNet)}（净得）</span>
+              </div>
+              <div class="text-charcoal-600 truncate">作品：《${escapeHtml(tx.postTitle)}》</div>
+              <div class="flex items-center justify-between text-[11px] text-charcoal-500 pt-1 border-t border-champagne-400/10">
+                <span>${escapeHtml(tx.method)} · 总额 ${formatCurrency(tx.grossAmount)}</span>
+                <span>平台服务费 ${formatCurrency(tx.feeAmount)}</span>
+              </div>
+            </div>
+          `
+          )
+          .join('');
+      }
+    }
+
+    function handlePublishSubmit(event) {
+      event.preventDefault();
+      const title = document.getElementById('pubTitle').value.trim();
+      const tag = document.getElementById('pubTag').value.trim();
+      const body = document.getElementById('pubContent').value.trim();
+      const isPaid = studioPubType === 'essay' && document.getElementById('pubIsPaid').checked;
+      const price = isPaid ? Math.max(1, Number(document.getElementById('pubPrice').value || 18)) : 0;
+      const customVideoUrl = document.getElementById('pubVideoUrl').value.trim();
+
+      if (!title || !body) {
+        showToast('请填写作品标题与正文内容');
+        return;
+      }
+
+      // 若当前为游客，发布时自动为其生成并记忆一个便捷档案，确保“有记忆用户信息”
+      if (!appState.currentUser) {
+        appState.currentUser = {
+          id: 'u-' + Date.now(),
+          name: '臻叙创作者',
+          email: '',
+          bio: '发布于臻叙创作中心',
+          joinedAt: new Date().toLocaleDateString('zh-CN'),
+        };
+        appState.savedProfiles = appState.savedProfiles || [];
+        appState.savedProfiles.unshift({ ...appState.currentUser });
+      }
+
+      const authorName = appState.currentUser.name;
+      let finalVideoUrl = '';
+      let isLocalVideo = false;
+      let videoFileName = '';
+
+      if (studioPubType === 'video') {
+        if (uploadedVideoObjectUrl) {
+          finalVideoUrl = uploadedVideoObjectUrl;
+          isLocalVideo = true;
+          videoFileName = uploadedVideoFileName || '本地上传视频';
+        } else if (customVideoUrl) {
+          finalVideoUrl = customVideoUrl;
+          videoFileName = '外部高清片源';
+        } else {
+          finalVideoUrl = 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4';
+          videoFileName = '臻叙示例影像短片.mp4';
+        }
+      }
+
+      const newPost = {
+        id: 'post-' + Date.now(),
+        type: studioPubType,
+        authorId: appState.currentUser.id,
+        authorName,
+        authorTitle: appState.currentUser.bio || '臻叙独立创作者',
+        authorInitials: authorName.slice(0, 1),
+        createdAt: '刚刚',
+        tag: tag || (studioPubType === 'video' ? '影像沙龙' : studioPubType === 'essay' ? '深度长文' : '短文札记'),
+        title,
+        excerpt: body.slice(0, 120) + (body.length > 120 ? '...' : ''),
+        body,
+        videoUrl: finalVideoUrl,
+        isLocalVideo,
+        videoFileName,
+        isPaid,
+        price,
+        likes: 1,
+        bookmarks: 0,
+        tipsTotal: 0,
+        comments: [],
+      };
+
+      appState.posts.unshift(newPost);
+      saveState();
+
+      document.getElementById('publishForm').reset();
+      document.getElementById('pubCharCount').textContent = '0 字';
+      document.getElementById('pubPriceRow').classList.add('hidden');
+      document.getElementById('uploadedVideoPreviewWrap').classList.add('hidden');
+      uploadedVideoObjectUrl = '';
+      uploadedVideoFileName = '';
+
+      showToast('作品已发布并同步至臻叙内容流');
+      switchView('feed');
+    }
+
+    // 模态框关闭辅助
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.classList.add('hidden');
+      el.classList.remove('flex');
+    }
+
+    // 初始化事件绑定
+    function bindEvents() {
+      document.querySelectorAll('[data-nav]').forEach((btn) => {
+        btn.addEventListener('click', () => switchView(btn.dataset.nav));
+      });
+
+      document.getElementById('brandLogoBtn').addEventListener('click', () => {
+        appState.activeFilter = 'all';
+        switchView('feed');
+      });
+
+      document.getElementById('quickPublishBtn').addEventListener('click', () => switchView('studio'));
+      document.getElementById('openStudioFromHeroBtn').addEventListener('click', () => switchView('studio'));
+
+      document.querySelectorAll('.filter-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          appState.activeFilter = chip.dataset.filter;
+          saveState();
+          renderNavAndHeader();
+          renderPosts();
+        });
+      });
+
+      document.getElementById('searchInput').addEventListener('input', (e) => {
+        appState.searchQuery = e.target.value;
+        renderPosts();
+      });
+
+      document.querySelectorAll('.pub-type-btn').forEach((btn) => {
+        btn.addEventListener('click', () => setStudioPubType(btn.dataset.pubType));
+      });
+
+      document.getElementById('pubIsPaid').addEventListener('change', (e) => {
+        document.getElementById('pubPriceRow').classList.toggle('hidden', !e.target.checked);
+      });
+
+      document.getElementById('pubContent').addEventListener('input', (e) => {
+        document.getElementById('pubCharCount').textContent = `${e.target.value.length} 字`;
+      });
+
+      document.getElementById('localVideoInput').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        try {
+          if (uploadedVideoObjectUrl) {
+            URL.revokeObjectURL(uploadedVideoObjectUrl);
+          }
+          uploadedVideoObjectUrl = URL.createObjectURL(file);
+          uploadedVideoFileName = file.name;
+
+          document.getElementById('uploadedVideoFileName').textContent = `${file.name} (${(file.size / (1024 * 1024)).toFixed(1)} MB)`;
+          const previewVid = document.getElementById('studioVideoPreview');
+          previewVid.src = uploadedVideoObjectUrl;
+          document.getElementById('uploadedVideoPreviewWrap').classList.remove('hidden');
+          showToast(`已载入本地视频：${file.name}`);
+        } catch (err) {
+          console.error('本地视频载入失败:', err);
+          showToast('无法读取该视频文件，请尝试其他格式');
+        }
+      });
+
+      document.getElementById('clearUploadedVideoBtn').addEventListener('click', () => {
+        if (uploadedVideoObjectUrl) URL.revokeObjectURL(uploadedVideoObjectUrl);
+        uploadedVideoObjectUrl = '';
+        uploadedVideoFileName = '';
+        document.getElementById('localVideoInput').value = '';
+        document.getElementById('uploadedVideoPreviewWrap').classList.add('hidden');
+      });
+
+      document.getElementById('publishForm').addEventListener('submit', handlePublishSubmit);
+
+      document.getElementById('toggleFeeConfigBtn').addEventListener('click', () => {
+        document.getElementById('feeConfigPanel').classList.toggle('hidden');
+      });
+
+      const feeSlider = document.getElementById('feeRateSlider');
+      feeSlider.value = appState.platformFeeRate ?? 12;
+      document.getElementById('feeRateDisplay').textContent = `${feeSlider.value}%`;
+      document.getElementById('creatorShareDisplay').textContent = `${100 - Number(feeSlider.value)}%`;
+
+      feeSlider.addEventListener('input', (e) => {
+        const val = Number(e.target.value);
+        appState.platformFeeRate = val;
+        document.getElementById('feeRateDisplay').textContent = `${val}%`;
+        document.getElementById('creatorShareDisplay').textContent = `${100 - val}%`;
+        saveState();
+      });
+
+      document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+        btn.addEventListener('click', () => closeModal(btn.dataset.closeModal));
+      });
+
+      ['authModal', 'checkoutModal', 'readerModal'].forEach((modalId) => {
+        const el = document.getElementById(modalId);
+        el.addEventListener('click', (e) => {
+          if (e.target === el) closeModal(modalId);
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          ['authModal', 'checkoutModal', 'readerModal'].forEach(closeModal);
+        }
+      });
+
+      document.getElementById('footerYear').textContent = new Date().getFullYear();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      bindEvents();
+      renderAll();
+    });
+  </script>
+</body>
+</html>
